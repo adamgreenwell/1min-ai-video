@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<ruleset name="1min.ai Video Generator">
+    <description>
+        PSR-12 plus PHP cross-version compatibility (PHP 7.4 minimum), matching
+        the AI Provider for 1min.ai connector's conventions.
+    </description>
+
+    <file>1min-ai-video.php</file>
+
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+
+    <arg name="extensions" value="php"/>
+    <arg name="basepath" value="./"/>
+    <arg name="colors"/>
+    <arg value="sp"/>
+
+    <rule ref="PSR12"/>
+
+    <config name="testVersion" value="7.4-"/>
+    <rule ref="PHPCompatibilityWP"/>
+
+    <!-- The plugin entry file legitimately mixes declarations with bootstrap
+         side effects (add_action) — standard for a WordPress plugin. -->
+    <rule ref="PSR1.Files.SideEffects">
+        <exclude-pattern>1min-ai-video.php</exclude-pattern>
+    </rule>
+</ruleset>

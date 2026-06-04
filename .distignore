@@ -1,0 +1,7 @@
+# Files excluded from the distributed (WordPress.org) plugin build.
+/.gitignore
+/.distignore
+/phpcs.xml.dist
+/composer.json
+/composer.lock
+/vendor

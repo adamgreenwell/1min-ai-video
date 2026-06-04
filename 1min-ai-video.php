@@ -3,7 +3,7 @@
 /**
  * Plugin Name: 1min.ai Video Generator
  * Plugin URI: https://github.com/adamgreenwell/1min-ai-video
- * Description: Adds a `1min-ai/generate-video` Ability that generates a video from a text prompt via the 1min.ai AI Client provider and saves it to the Media Library. Independent, unofficial; companion to AI Provider for 1min.ai.
+ * Description: Text-to-video via 1min.ai as a WordPress Ability; saves the generated clip to the Media Library.
  * Requires at least: 6.9
  * Requires PHP: 7.4
  * Requires Plugins: ai-provider-for-1min-ai, abilities-api
