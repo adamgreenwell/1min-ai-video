@@ -35,6 +35,40 @@ $result  = $ability->execute( array( 'prompt' => 'a kite surfer at golden hour, 
 - The **Abilities API** (plugin, or WordPress core where available).
 - A 1min.ai plan with text-to-video access.
 
+## Installation
+
+Install the connector and the Abilities API first, then add this plugin by any
+method below and activate it. There's no build step — it's a single file with no
+runtime dependencies of its own.
+
+### Option 1 — Upload a ZIP in wp-admin (easiest)
+
+1. On the [repository page](https://github.com/adamgreenwell/1min-ai-video), click **Code → Download ZIP** (or download a release asset).
+2. In WordPress: **Plugins → Add New → Upload Plugin**, choose the ZIP, **Install Now**, then activate **1min.ai Video Generator**.
+
+### Option 2 — FTP / SFTP
+
+1. Download and unzip the repository.
+2. Rename the extracted folder to `1min-ai-video` (GitHub's auto-ZIP unzips to `1min-ai-video-main`).
+3. Upload it into `wp-content/plugins/` and activate the plugin.
+
+### Option 3 — git clone
+
+```bash
+cd wp-content/plugins
+git clone https://github.com/adamgreenwell/1min-ai-video.git
+```
+
+Then activate the plugin.
+
+### Option 4 — WP-CLI
+
+```bash
+wp plugin install https://github.com/adamgreenwell/1min-ai-video/archive/refs/heads/main.zip --activate
+```
+
+> Installs into a folder named `1min-ai-video-main`; rename it to `1min-ai-video` (or use a release ZIP) so the slug matches.
+
 ## Notes
 
 - Generation is **synchronous and slow** (1–2 minutes per clip) — invoke it from a context that tolerates a long-running request.
